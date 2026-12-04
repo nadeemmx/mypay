@@ -1,15 +1,7 @@
 <div align="center">
 
-```
-██╗   ██╗ ██████╗ ██╗   ██╗██████╗ ██╗    ██████╗  ██████╗
-╚██╗ ██╔╝██╔═══██╗██║   ██║██╔══██╗██║    ██╔══██╗██╔════╝
- ╚████╔╝ ██║   ██║██║   ██║██████╔╝██║    ██████╔╝██║  ███╗
-  ╚██╔╝  ██║   ██║██║   ██║██╔═══╝ ██║    ██╔═══╝ ██║   ██║
-   ██║   ╚██████╔╝╚██████╔╝██║     ██║    ██║     ╚██████╔╝
-   ╚═╝    ╚═════╝  ╚═════╝ ╚═╝     ╚═╝    ╚═╝      ╚═════╝
-```
 
-# YOUPI PG V2
+# MYPAY
 
 ### A Self-Hosted UPI Payment Gateway for Merchants
 
@@ -20,7 +12,7 @@
 >
 > ## Research Project — Experimental Use Only
 >
-> **YOUPI PG V2 is an independent, experimental research and learning project. It is not represented as a certified, bank-approved, NPCI-approved, audited, or production-ready payment gateway.** It is published primarily for external developers to study, test, review, and contribute to.
+> **MYPAY is an independent, experimental research and learning project. It is not represented as a certified, bank-approved, NPCI-approved, audited, or production-ready payment gateway.** It is published primarily for external developers to study, test, review, and contribute to.
 >
 > - **Appropriate scope:** local development, test environments, demos, learning, and carefully controlled experiments. Small projects or early-stage businesses may evaluate it only after independently assessing the risks and their legal/compliance obligations.
 > - **Not for critical payments:** do not rely on it for essential, high-value, high-volume, time-sensitive, or business-critical transactions. Do not use it as the sole source of truth for payment confirmation.
@@ -66,7 +58,7 @@
 
 ## Live Product Demos
 
-See **YOUPI PG V2** live in action across Desktop and Mobile checkout flows:
+See **MYPAY** live in action across Desktop and Mobile checkout flows:
 
 |                                                                                                                                              Desktop Modal Flow                                                                                                                                               |                                                                                                                  Mobile Drawer & App Switcher                                                                                                                   |
 | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
@@ -101,7 +93,7 @@ Traditional payment gateways (Razorpay, Cashfree, PayU, Stripe) lock your revenu
 
 ## Public vs Private Edition
 
-This repository is the **public showcase edition** of YOUPI PG V2. It contains approximately 50% of the project's functionality, selected to demonstrate engineering capability while keeping proprietary and sensitive implementation details private.
+This repository is the **public showcase edition** of MYPAY. It contains approximately 50% of the project's functionality, selected to demonstrate engineering capability while keeping proprietary and sensitive implementation details private.
 
 ### What is included in this public edition
 
@@ -331,7 +323,7 @@ npm test
 
 ```text
 ============================================================
- YOUPI PG V2 — FULL REGRESSION TEST RUNNER
+ MYPAY — FULL REGRESSION TEST RUNNER
 Running 31 curated test suites...
 ============================================================
 [1/31] Testing packages/common/src/__tests__/common.test.js...  PASS (0.22s)
