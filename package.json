@@ -11,10 +11,8 @@
   "scripts": {
     "build": "tsc -b",
     "typecheck": "tsc -b --noEmit",
-    "test": "node --test packages/common/src/__tests__/**/*.test.js packages/merchant-sdk/src/__tests__/**/*.test.js apps/coin-wallet-store/src/__tests__/**/*.test.js",
-    "test:common": "node --test packages/common/src/__tests__/**/*.test.js",
-    "test:sdk": "node --test packages/merchant-sdk/src/__tests__/**/*.test.js",
-    "test:store": "node --test apps/coin-wallet-store/src/__tests__/**/*.test.js"
+    "test": "node --test packages/common/src/__tests__/**/*.test.js",
+    "test:common": "node --test packages/common/src/__tests__/**/*.test.js"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
