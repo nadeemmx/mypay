@@ -99,6 +99,34 @@ Traditional payment gateways (Razorpay, Cashfree, PayU, Stripe) lock your revenu
 
 <br/>
 
+## Public vs Private Edition
+
+This repository is the **public showcase edition** of YOUPI PG V2. It contains approximately 50% of the project's functionality, selected to demonstrate engineering capability while keeping proprietary and sensitive implementation details private.
+
+### What is included in this public edition
+
+- **Universal merchant checkout SDK** (`@youpi/merchant-sdk`) — the `youpi.js` embed script with `data-youpi-pay` declarative binding and `Youpi.pay()` programmatic API
+- **Shared domain library** (`@youpi/common`) — currency handling (paise arithmetic), cryptographic helpers, UPI URI builders, contracts, and state machine definitions
+- **Customer checkout portal** — responsive checkout modal with dynamic vector QR code, UPI app deep-linking, WhatsApp OTP pre-checkout, and five standardized outcome pages
+- **Reference demo store** — `coin-wallet-store` demonstrating an end-to-end purchase flow across all outcome states
+- **Documentation** — installation, integration, white-label, and API reference guides
+- **OpenAPI 3.0 specification** — public REST API contract
+
+### What is excluded (private edition only)
+
+The following components are maintained exclusively in the private repository:
+
+- Payment core REST API server with state machine and verification pipeline
+- SQLite database schema, migrations, and repository layer
+- SMS observer, Gmail observer, and Android observer APK
+- Merchant admin panel with white-label customizer and till billing desk
+- Control Center process supervisor
+- Payment help portal
+- Server-side business logic, payment processing, and attribution engine
+- Deployment configurations, Docker manifests, and operational scripts
+
+The private edition contains 100% of the complete, working source code and is intended for self-hosted deployment. This public edition is independently understandable and buildable for demonstration and evaluation purposes.
+
 ---
 
 ## Architecture at a Glance
